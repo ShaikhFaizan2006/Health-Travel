@@ -18,7 +18,7 @@ app.add_middleware(
 
 # Configure Gemini API
 # Set your API key as environment variable: GEMINI_API_KEY
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyB24J44VSl156k42m_tNtJfE3i2j0H65oY")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyAQeg7W-xzRupo4YFYm31PqQaJBFn_JEU8")
 if GEMINI_API_KEY:
     genai.configure(api_key=GEMINI_API_KEY)
 
